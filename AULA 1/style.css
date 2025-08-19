@@ -1,0 +1,16 @@
+body {
+    padding: 10px;
+    text-align: center;
+}
+
+.foto1 {
+    width: 25%;
+    margin-left: 15px;
+    height: auto;
+}
+
+.foto2 {
+    width: 15%;
+    margin-left: 0px;
+    height: auto;
+}
